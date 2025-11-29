@@ -1,4 +1,4 @@
-## Interface: @toc-version-retail@,@toc-version-midnight@
+## Interface: @toc-version-retail@,@toc-version-midnight@,120000
 ## Title: Handynotes - Phase Diving Conduit
 ## Notes: Shows Phase Diving Conduits on the map.
 ## IconAtlas: flightmaster_ancientwaygate-taxinode_neutral
