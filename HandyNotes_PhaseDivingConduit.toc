@@ -6,6 +6,8 @@
 ## Notes: Shows Phase Diving Conduits on the map.
 ## IconAtlas: flightmaster_ancientwaygate-taxinode_neutral
 ## Author: Numy
+## X-GameType: [Game]
+## X-GameFamily: [Family]
 ## Version: @project-version@
 ## SavedVariables: HandyNotes_PhaseDivingConduitDB
 ## X-Curse-Project-ID: 1324646
